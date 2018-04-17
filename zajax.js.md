@@ -60,7 +60,7 @@
   }
 
   zajax
-    .upload(UPLOAD, data)
+    .upload('/api/upload', data)
     .then(...)
     .catch(...)
 ```
